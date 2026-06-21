@@ -1,0 +1,14 @@
+{
+  "name": "lens",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "backend": "npm --workspace=backend run dev",
+    "mobile": "npm --workspace=mobile run start",
+    "lint": "npm --workspace=backend run lint"
+  }
+}
